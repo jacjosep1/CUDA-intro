@@ -1,5 +1,6 @@
 # CUDA Mandelbrot Renderer
 Simple program to render the Mandelbrot set using a GPU. 
+![alt text](image.png)
 
 ## Requirements
 - gcc 13.3.0
