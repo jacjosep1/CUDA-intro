@@ -1,5 +1,6 @@
 # CUDA Mandelbrot Renderer
-Simple program to render the Mandelbrot set using a GPU. 
+Simple program to render the Mandelbrot set using a GPU. Use the mouse wheel to zoom, and middle mouse button to pan. 
+
 ![alt text](image.png)
 
 ## Requirements
